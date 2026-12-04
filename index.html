@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Muhamad Hasan Fadhilah – Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F8FAFC;--surface:#FFFFFF;--ink:#0F172A;--muted:#475569;--line:#E2E8F0;--accent:#1D4ED8;--accent-ink:#FFFFFF;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65;font-size:17px}
+h1,h2,h3{font-family:"Bricolage Grotesque","Instrument Sans",system-ui,sans-serif;line-height:1.08;margin:0;letter-spacing:-.02em}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+section{padding:88px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(28px,4vw,40px);margin-bottom:12px}
+.lead{color:var(--muted);max-width:56ch;margin:0 0 36px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* Hero */
+.hero{border-top:0;padding:96px 0 88px}
+.hero h1{font-size:clamp(40px,8vw,92px);font-weight:800;max-width:14ch}
+.hero p{font-size:clamp(18px,2.2vw,22px);max-width:46ch;color:var(--muted);margin:28px 0 36px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--accent);color:var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.photo{float:right;width:min(260px,38%);aspect-ratio:4/5;border:1.5px dashed var(--line);border-radius:20px;display:grid;place-items:center;color:var(--muted);font-size:14px;text-align:center;padding:12px;margin:0 0 0 24px}
+
+/* About */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.about p{margin:0 0 16px}
+.facts{margin:0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.facts li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.facts span{color:var(--muted)}
+
+/* Logos */
+.logos{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:16px}
+.logo{border-style:solid!important;position:relative;aspect-ratio:1;border:1.5px dashed var(--line);border-radius:18px;background:var(--surface);display:grid;place-items:center;text-align:center;font-size:13px;color:var(--muted);cursor:pointer;overflow:hidden;padding:10px}
+.logo:hover{border-color:var(--accent)}
+.logo img{position:absolute;inset:14px;width:calc(100% - 28px);height:calc(100% - 28px);object-fit:contain}
+.logo input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.logo b{display:block;color:var(--ink);font-weight:600;font-size:14px}
+
+/* Tabs */
+.tablist{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:32px}
+.tab{font:inherit;font-weight:600;background:none;border:0;border-bottom:3px solid transparent;padding:12px 16px;color:var(--muted);cursor:pointer;margin-bottom:-1px}
+.tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+.panel{display:grid;grid-template-columns:1.1fr .9fr;gap:40px}
+.panel[hidden]{display:none}
+.panel h3{font-size:28px;margin-bottom:12px}
+.panel p{margin:0 0 14px;color:var(--muted)}
+.panel .role{color:var(--ink);font-weight:600}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.tags span{border:1px solid var(--accent);color:var(--accent);background:var(--surface);border-radius:999px;padding:4px 12px;font-size:14px;font-weight:500}
+.shot{aspect-ratio:4/3;border:1px solid var(--line);border-radius:18px;display:grid;place-items:center;color:var(--muted);font-size:14px;background:var(--surface);text-align:center;padding:12px}
+
+/* Closing */
+.closing{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.contact a{display:block;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:600}
+.contact a:hover{color:var(--accent)}
+footer{padding:32px 0 48px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+
+@media (max-width:760px){
+ section{padding:64px 0}
+ .about,.closing,.panel{grid-template-columns:1fr;gap:28px}
+ .photo{float:none;width:100%;max-width:220px;margin:0 0 28px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="wrap hero" id="hero">
+  <div class="photo">Your photo<br>(replace later)</div>
+  <h1>Muhamad Hasan Fadhilah</h1>
+  <p><b style="color:var(--ink)">Information Systems Undergraduate | IT Support &amp; Operational Reliability</b><br>Bridging information systems thinking with practical, calm execution under real-world pressure.</p>
+  <div class="btns">
+    <a class="btn primary" href="#projek">View Projects</a>
+    <a class="btn" href="#kontak">Get in Touch</a>
+  </div>
+</header>
+
+<main>
+<section id="about">
+  <div class="wrap">
+    <h2>About me</h2>
+    <p class="lead">Information Systems student with hands-on IT support experience.</p>
+    <div class="about">
+      <div>
+        <p>Information Systems undergraduate student at Cakrawala University with a Diploma in Information Technology background and 8 months of IT Support internship experience at 24Slides. Experienced in device troubleshooting, system installations, and structured technical support for internal users.</p>
+        <p>Currently working full-time in high-volume F&amp;B kitchen operations, an environment that sharpens real-time multitasking, rapid time estimation, and steady decision-making under pressure. My goal is to build practical, reliable information systems and workflows that solve everyday operational bottlenecks.</p>
+      </div>
+      <ul class="facts">
+        <li><span>Location</span>Malang, East Java</li>
+        <li><span>Studying</span>Information Systems, Cakrawala University</li>
+        <li><span>Background</span>Diploma in Information Technology</li>
+        <li><span>Experience</span>8 months IT Support, 24Slides</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="aplikasi">
+  <div class="wrap">
+    <h2>Related applications</h2>
+    <p class="lead">Tools used across my projects and hands-on work. Click a box to place a logo (it shows only in your browser; for the final version, add the logo files to the page).</p>
+    <div class="logos">
+      <label class="logo"><span><b></b><img src="virtualbox.png"></span></label>
+      <label class="logo"><span><b></b><img src="kali.png"></span></label>
+      <label class="logo"><span><b></b><img src="win.png"></span></label>
+      <label class="logo"><span><b></b><img src="figma.png"></span></label>
+      <label class="logo"><span><b></b><img src="python.png"></span></label>
+    </div>
+  </div>
+</section>
+
+<section id="projek">
+  <div class="wrap">
+    <h2>Selected projects</h2>
+    <p class="lead">Select a tab to read about each project.</p>
+    <div class="tablist" role="tablist" aria-label="Projects">
+      <button class="tab" role="tab" id="t1" aria-controls="p1" aria-selected="true">Networking &amp; Security Lab</button>
+      <button class="tab" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">IT Operations &amp; Support</button>
+    </div>
+    <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
+      <div>
+        <h3>Personal Networking &amp; Cybersecurity Lab (VirtualBox)</h3>
+        <p class="role">Personal project</p>
+        <p>Built a local virtualized lab environment using Windows and Kali Linux to practice network fundamentals, system monitoring, and log analysis.</p>
+        <p class="role" style="margin-top:18px">Focus &amp; tools</p>
+        <div class="tags" style="margin-top:8px"><span>Network Fundamentals</span><span>Log Analysis</span><span>Compliance Concepts</span><span>VirtualBox</span><span>Kali Linux</span><span>Windows</span></div>
+      </div>
+      <div class="shot">Screenshot / image of project 1</div>
+    </div>
+    <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+      <div>
+        <h3>Internal IT Operations &amp; User Support</h3>
+        <p class="role">24Slides internship · 8 months</p>
+        <p>Handled hardware/software diagnostics, OS installations, and daily technical support for internal staff across an 8-month internship.</p>
+        <p class="role" style="margin-top:18px">Focus &amp; tools</p>
+        <div class="tags" style="margin-top:8px"><span>Device Troubleshooting</span><span>System Installation</span><span>Technical Support</span></div>
+      </div>
+      <div class="shot">Screenshot / image of project 2</div>
+    </div>
+  </div>
+</section>
+
+<section id="kontak">
+  <div class="wrap closing">
+    <div>
+      <h2>Contact</h2>
+      <p class="lead" style="margin-bottom:0">Open to discussions regarding internships, Information Systems projects, or technical operations roles. Feel free to reach out.</p>
+    </div>
+    <div class="contact">
+      <a href="mailto:muhhasanfdlh@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/muhamad-hasan-fadhilah-83845433b/">LinkedIn</a>
+      <a href="https://github.com/AdminPokoke">Github</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 Muhamad Hasan Fadhilah</div></footer>
+
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  function select(t){
+    tabs.forEach(function(x){
+      var on=x===t;
+      x.setAttribute('aria-selected',on);
+      x.tabIndex=on?0:-1;
+      document.getElementById(x.getAttribute('aria-controls')).hidden=!on;
+    });
+    t.focus();
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){select(t)});
+    t.addEventListener('keydown',function(e){
+      if(e.key==='ArrowRight')select(tabs[(i+1)%tabs.length]);
+      if(e.key==='ArrowLeft')select(tabs[(i-1+tabs.length)%tabs.length]);
+    });
+  });
+  document.querySelectorAll('.logo input').forEach(function(inp){
+    inp.addEventListener('change',function(){
+      var f=inp.files&&inp.files[0]; if(!f)return;
+      var r=new FileReader();
+      r.onload=function(){
+        var box=inp.parentNode, old=box.querySelector('img');
+        if(old)old.remove();
+        var img=document.createElement('img'); img.src=r.result; img.alt='App logo';
+        box.querySelector('span').style.visibility='hidden';
+        box.insertBefore(img,inp);
+      };
+      r.readAsDataURL(f);
+    });
+  });
+})();
+</script>
+</body>
+</html>
